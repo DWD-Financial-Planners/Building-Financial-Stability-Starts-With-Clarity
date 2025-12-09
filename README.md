@@ -115,7 +115,3 @@ Whether you’re starting out, rebuilding, investing, or planning ahead, DWD off
 - **Email:** info@dwdfinancialplanners.co.za  
 - **Website:** https://dwdfinancialplanners.co.za/  
 - **Address:** 90 Vleiroos Street, Winchester Hills, Johannesburg South
-
----
-
-*If you’d like another version — more formal, more conversational, more technical, or more storytelling — just let me know.*
